@@ -9,6 +9,10 @@ Claude Code를 처음 쓰는 분이 Windows 노트북에 실습 환경을 한 �
 3. 이 저장소의 `claude-code-setup.md`를 내려받아 Code 탭에 첨부하고 "이 파일대로 진행해 줘"라고 보냅니다.
 4. Claude가 이미 있는 것은 건너뛰고 없는 것만 설치한 뒤 마지막에 결과 표를 보여 줍니다. 표에 ❌ 줄이 없으면 끝입니다.
 
+## 데스크톱 앱 설정
+
+Claude Code를 오래 돌려 두거나 휴대폰으로 이어서 쓰려면 앱 설정에서 켜 둘 항목이 있습니다. 그림과 주의할 점은 `claude-desktop-settings.md`에 있습니다: 권한 우회 모드 허용, Remote Control, 절전 모드 방지, 동적 워크플로.
+
 ## 설치되는 것
 
 - Git, Python 3.14, Node.js LTS: winget으로 설치
